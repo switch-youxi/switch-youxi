@@ -1,3 +1,21 @@
+# Hi, I'm switch-youxi 👋
+
+PHP full-stack developer based in China. I build web projects, automation scripts and small tools, and I'm currently exploring AI agent workflows (QwenPaw / AgentScope) for always-on cloud automation.
+
+## What I do
+
+- PHP / MySQL web development and maintenance
+- Automation scripts, scheduled jobs and lightweight data collection
+- AI agent experiments: cron jobs, channel integrations, MCP tools
+
+## Currently exploring
+
+- QwenPaw & AgentScope Platform
+- Open-source tooling for developers
+
+## Contact
+
+- Email: 465609508@qq.com
 ## Hi there 👋
 
 <!--
